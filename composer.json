@@ -1,0 +1,11 @@
+{
+  "name": "estudo/design-patterns",
+  "description": "Estudo de Design Patterns Comportamentais em PHP",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "require": {}
+}

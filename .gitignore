@@ -1,0 +1,12 @@
+# Composer
+/vendor/
+composer.lock
+
+# Docker
+.env
+*.log
+
+# SO / IDE
+.DS_Store
+.idea/
+.vscode/
